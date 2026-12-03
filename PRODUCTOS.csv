@@ -92,10 +92,10 @@ D-X95;;Calculadoras Daihatsu;21900;;;FOTOS1;;Calculadora Cientìfica DAIHATSU;10
 D-AF6500-B;;Cocina;AGOTADO;;;FOTOS1;'7799199015959;Freidora de Aire 6.5 L D-AF6510 | Negro;Potencia de 1750 W;Control de temperatura ajustable de 80 ºC a 200 ºC.;Peso: 5,05 kg.
 D-AF6510-B;;Cocina;AGOTADO;;;FOTOS1;'7799199017830;Freidora de Aire 6.5 L D-AF6510 | Negro;Potencia de 1750 W;Control de temperatura ajustable de 80 ºC a 200 ºC.;Peso: 5,05 kg.
 D-AF6510-W;;Cocina;AGOTADO;;;FOTOS1;'7799199017830;Freidora de Aire 6.5 L D-AF6510 | Blanco;Potencia de 1750 W;Control de temperatura ajustable de 80 ºC a 200 ºC.;Peso: 5,05 kg.
-D-BP1500/B;;Cocina;PROXIMAMENTE;;;FOTOS1;;Batidora Planetaria | Negro;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
-D-BP1500/C;;Cocina;PROXIMAMENTE;;;FOTOS1;;Batidora Planetaria | Color Crema;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
-D-BP1500/R;;Cocina;PROXIMAMENTE;;;FOTOS1;;Batidora Planetaria | Rojo;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
-D-BP1500/W;;Cocina;PROXIMAMENTE;;;FOTOS1;;Batidora Planetaria | Blanco;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
+D-BP1500/B;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Batidora Planetaria | Negro;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
+D-BP1500/C;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Batidora Planetaria | Color Crema;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
+D-BP1500/R;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Batidora Planetaria | Rojo;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
+D-BP1500/W;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Batidora Planetaria | Blanco;1500 Watts / Bowl de 5 litros / 10 Velocidades;Accesorios: Gancho amasador, Batidor plano y Globo;Movimiento planetario
 D-CF1000;;Cocina;AGOTADO;;;FOTOS1;'7799199017861;Cafetera de filtro;Capacidad: 1,25 L (hasta 10 tazas);Potencia: 750 W;Filtro permanente reutilizable
 D-CF2000;;Cocina;199900;;;FOTOS1;;Cafetera Espresso;Capacidad: 2 L;Potencia: 1600 W, Presión: 20 bares;Espumador de leche
 D-CF3000;;Cocina;439900;;;FOTOS1;;Cafetera Espresso con molinillo;Contenedor de granos de café;Potencia: 1600 W, Presión: 20 bares;Espumador de leche
@@ -112,19 +112,19 @@ D-MW1-20MW;;Cocina;AGOTADO;;;FOTOS1;;Microondas Mecánico;Capacidad 20 Litros;Po
 D-MW2-20M;;Cocina;AGOTADO;;;FOTOS1;;Microondas Mecánico;Capacidad 20 Litros;Potencia 700W - 5 niveles;Temporizador
 D-MW3-20D;;Cocina;AGOTADO;;;FOTOS1;;Microondas Digital;Capacidad 20 Litros;Potencia 700W - 6 modos de cocción;Temporizador
 D-MW4-25D;;Cocina;AGOTADO;;;FOTOS1;;Microondas Digital con Grill;Capacidad 25 Litros;Potencia 900W;Temporizador
-D-PARR01;;Cocina;PROXIMAMENTE;;;FOTOS1;;Parrilla Estilo Ahumador con Tapa;Medidas: 110x65x107cm;Con mesa lateral, ruedas y medidor de temperatura;
-D-PARR02;;Cocina;PROXIMAMENTE;;;FOTOS1;;Parrilla Tipo Estaca;Medidas: 50x50x75cm;Angulo Ajustable;
-D-PARR03;;Cocina;PROXIMAMENTE;;;FOTOS1;;Parrilla Estilo Chulengo con Tapa;Medidas: 97x48x101cm;Con espacio para hacer fuego;
-D-PARR04;;Cocina;PROXIMAMENTE;;;FOTOS1;;Parrilla Estilo Fogonero;Incluye: Estaca, Plancha y Parrilla;Medidas: 90x90x25cm;Espesor: 3mm
+D-PARR01;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Parrilla Estilo Ahumador con Tapa;Medidas: 110x65x107cm;Con mesa lateral, ruedas y medidor de temperatura;
+D-PARR02;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Parrilla Tipo Estaca;Medidas: 50x50x75cm;Angulo Ajustable;
+D-PARR03;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Parrilla Estilo Chulengo con Tapa;Medidas: 97x48x101cm;Con espacio para hacer fuego;
+D-PARR04;;Cocina;PROXIMAMENTE;SI;;FOTOS1;;Parrilla Estilo Fogonero;Incluye: Estaca, Plancha y Parrilla;Medidas: 90x90x25cm;Espesor: 3mm
 D-PI1200-B;;Cocina;109900;;;FOTOS1;'7799199016055;Picadora de Carne 1200 W | Negro;Motor de 1,18 kW (1200 W).;Cuchillas y discos de acero inoxidable.;Dise±o liviano: 2,3 kg.
 D-PI1200-W;;Cocina;109900;;;FOTOS1;'7799199016055;Picadora de Carne 1200 W | Blanco;Motor de 1,18 kW (1200 W).;Cuchillas y discos de acero inoxidable.;Dise±o liviano: 2,3 kg.
 D-PR500-BK;;Cocina;AGOTADO;;;FOTOS1;;Procesadora de alimentos;Capacidad: 2 L;Potencia: 500 W;Contenedor de vidrio, 4 cuchillas de acero inoxidable
 D-PR500-BU;;Cocina;AGOTADO;;;FOTOS1;;Procesadora de alimentos;Capacidad: 2 L;Potencia: 500 W;Contenedor de vidrio, 4 cuchillas de acero inoxidable
 D-SAR1500;;Cocina;AGOTADO;;;FOTOS1;'7799199016024;Sarten Eléctrica;Capacidad: 6 Litros;Sistema de cocción eléctrico con función mantener caliente;Dimensiones: 30 x 30 x 6 cm
-D-TA16;;Cocina;159900;SI;;FOTOS1;;Cesto de basura para pañales automático | 16 lts;Dimensiones: 19,8 Î 26,1 Î 46,2 cm;funciona con 2 pilas tipo AA (no incluidas);
-D-TA42;;Cocina;189900;SI;;FOTOS1;;Cesto de basura automático | 42 lts;Dimensiones: 28,8 Î 41,6 Î 57 cm;funciona con 2 pilas tipo D (no incluidas);
-D-TA7-BK;;Cocina;79900;SI;;FOTOS1;;Cesto de basura automático | 7 lts | Negro;Dimensiones: 15 Î 23 Î 28,3 cm;funciona con 2 pilas tipo AA (no incluidas);
-D-TA7-SL;;Cocina;79900;SI;;FOTOS1;;Cesto de basura automático | 7 lts | Plateado;Dimensiones: 15 Î 23 Î 28,3 cm;funciona con 2 pilas tipo AA (no incluidas);
+D-TA16;;Cocina;159900;;;FOTOS1;;Cesto de basura para pañales automático | 16 lts;Dimensiones: 19,8 Î 26,1 Î 46,2 cm;funciona con 2 pilas tipo AA (no incluidas);
+D-TA42;;Cocina;189900;;;FOTOS1;;Cesto de basura automático | 42 lts;Dimensiones: 28,8 Î 41,6 Î 57 cm;funciona con 2 pilas tipo D (no incluidas);
+D-TA7-BK;;Cocina;79900;;;FOTOS1;;Cesto de basura automático | 7 lts | Negro;Dimensiones: 15 Î 23 Î 28,3 cm;funciona con 2 pilas tipo AA (no incluidas);
+D-TA7-SL;;Cocina;79900;;;FOTOS1;;Cesto de basura automático | 7 lts | Plateado;Dimensiones: 15 Î 23 Î 28,3 cm;funciona con 2 pilas tipo AA (no incluidas);
 D-TA50;;Cocina;209900;;;FOTOS1;'7799199015942;Cesto de basura automático | 50 lts;Dimensiones: 29,3 Î 42 Î 67,3 cm;funciona con 3 pilas tipo C (no incluidas);
 ML-BASE01B;;Cocina;22900;;;FOTOS2;;Base Móvil Con Ruedas Electrodomésticos Heladera Lavarropas;Extensible hasta 56 x 56cm;Soporta hasta 138Kg;
 ML-BASE02G;;Cocina;36500;;;FOTOS2;;Base Móvil Reforzada Con Ruedas Electrodomésticos;Extensible hasta 60 x 60cm;Soporta hasta 138Kg;
@@ -149,17 +149,17 @@ D-CB4000-C;;Contadoras de Billetes;2099900;SI;;FOTOS1;'7799199012477;Clasificado
 D-CB4100-C;;Contadoras de Billetes;2299900;SI;;FOTOS1;;Clasificadora de Billetes con Impresora Termica;Tipo de detección: IMAGEN / IR /UV /MG;Detecta billetes falsos / Hasta 25 monedas / 2 CIS tech / Pantalla FULL Touch;Carga Superior / Doble Bandeja de Descarga / Capacidad de carga sup.: 500 Billetes
 D-CE10-BK;;Gimnasio;AGOTADO;;;FOTOS1;;Trampolin Fitness | Cobertor Negro;Diametro: 1 mts.;Plegable;
 D-CE10-RD;;Gimnasio;AGOTADO;;;FOTOS1;;Trampolin Fitness | Cobertor Rojo;Diametro: 1 mts.;Plegable;
-ML-GYM01;;Gimnasio;199900;SI;;FOTOS2;'7799199015997;Banco Pecho Plano Gimnasio Plegable;Altura: 105cm, Largo 120cm, Ancho: 71cm;Soporta hasta 150kg;Materiales: Hierro, espuma, cuero sintetico
-ML-GYM02;;Gimnasio;195900;SI;;FOTOS2;'7799199016000;Soporte Para Barra Sentadillas Regulable;Altura regulable: 112-177cm, Ancho: 53cm;Soporta hasta 250kg;Material: Hierro
+ML-GYM01;;Gimnasio;199900;;;FOTOS2;'7799199015997;Banco Pecho Plano Gimnasio Plegable;Altura: 105cm, Largo 120cm, Ancho: 71cm;Soporta hasta 150kg;Materiales: Hierro, espuma, cuero sintetico
+ML-GYM02;;Gimnasio;195900;;;FOTOS2;'7799199016000;Soporte Para Barra Sentadillas Regulable;Altura regulable: 112-177cm, Ancho: 53cm;Soporta hasta 250kg;Material: Hierro
 ML-GYM03;;Gimnasio;AGOTADO;;;FOTOS2;;Barra de Dominadas Para Colgar en la Pared;Ancho: 96cm, Alto: 28,5cm, Profundidad: 67cm;Soporta hasta 200kg;Material: Hierro y Espuma
-ML-GYM04;;Gimnasio;189900;SI;;FOTOS2;;Banco Gimnasio Plano Multiangular;Altura: 93,5cm, Largo 111cm, Ancho: 31cm;Respaldo regulable con 8 posiciones;Materiales: Hierro, espuma, cuero sintetico
+ML-GYM04;;Gimnasio;189900;;;FOTOS2;;Banco Gimnasio Plano Multiangular;Altura: 93,5cm, Largo 111cm, Ancho: 31cm;Respaldo regulable con 8 posiciones;Materiales: Hierro, espuma, cuero sintetico
 ML-GYM05;;Gimnasio;279900;;;FOTOS2;;Agarres Dorsales para Polea de Gimnasio SET x5;Ancho de los agarres: 30.5cm, 30.5cm, 55.5cm, 60.5cm, 81.5cm;Incluye 5 ganchos de acero reforzado;Materiales: Acero recubierto en goma rugosa antideslizante
 ML-GYM06;;Gimnasio;AGOTADO;;;FOTOS2;;Banco Multifuncion de Gimnasio;Altura regulable: 95-118cm, Ancho: 115cm, largo: 170cm;Incluye: Modulo para piernas, Modulo para scott de bicep;Materiales: Hierro, espuma, cuero sintetico
 ML-GYM07;;Gimnasio;99900;;;FOTOS2;;Tabla de Pilates Reformer Plegable con Cronometro;Largo: 55cm, Ancho: 43cm;Incluye: Bandas con manijas, Almohadilla y Temporizador;Materiales: Prolipopireno de alta densidad y espuma
 ML-GYM08;;Gimnasio;AGOTADO;;;FOTOS2;;Banco Reclinable con Modulo Para Scott de Bicep;Altura: 40-102cm, Ancho: 30cm, Largo: 130cm;Incluye Bandas Elasticas con Manijas;Materiales: Hierro, espuma, cuero sintetico
 ML-GYM09;;Gimnasio;AGOTADO;;;FOTOS2;;Banco con Modulo Para Piernas y Para Scott de Bicep;Altura: 40-102cm, Ancho: 30cm, Largo: 122cm;Incluye Bandas Elasticas con Manijas;Materiales: Hierro, espuma, cuero sintetico
 ML-GYM10;;Gimnasio;649900;SI;;FOTOS2;;Aparato Para Piernas;Altura: 105cm, Ancho: 94cm, Largo: 95cm;Soporta un usuario de hasta 150kg;Materiales: Hierro, espuma, cuero sintetico
-ML-GYM11;;Gimnasio;469900;SI;;FOTOS2;;Camilla de Inversion Gravitacional;Altura: 152cm, Ancho: 74cm, Largo: 115cm;Soporta un usuario de hasta 150kg;Materiales: Hierro, espuma, cuero sintetico
+ML-GYM11;;Gimnasio;469900;;;FOTOS2;;Camilla de Inversion Gravitacional;Altura: 152cm, Ancho: 74cm, Largo: 115cm;Soporta un usuario de hasta 150kg;Materiales: Hierro, espuma, cuero sintetico
 ML-GYM12;;Gimnasio;409900;SI;;FOTOS2;;Banco Multiangular Reforzado;Altura: 132cm, Ancho: 65cm, Largo: 153cm;Soporta hasta 400kg ;Materiales: Hierro, espuma, cuero sintetico
 ML-PEDAL01;;Gimnasio;89900;;;FOTOS2;;Pedalera Bicicleta Ergometrica con Monitor Digital;Alto: 32cm, Ancho 20cm, Profundidad: 40cm;Peso: 3.3kg;Requiere Baterias (NO incluidas)
 ML-YOGA-1;;Gimnasio;15900;;;FOTOS2;;Mat de Yoga;Largo: 173cm, Ancho: 61cm, Espesor: 6mm;Material: PVC;Color: Violeta
@@ -264,9 +264,9 @@ D-S8010BT;;Parlantes;134900;;;FOTOS1;'7799199013948;Parlante Bluetooth;"Potencia
 D-S8020BT;;Parlantes;209900;;;FOTOS1;;Parlante Bluetooth;Potencia: 4000W PMPO, con dos woofers de 8ö y tweeter de 1ö;Función karaoke: incluye micrófono cableado;Dimensiones: 28 x 28 x 82cm
 D-S8030BT;;Parlantes;209900;;;FOTOS1;;Parlante Bluetooth;"Potencia: 4000W PMPO con configuración de 3 parlantes, incluyendo woofer de 8""";Función karaoke: incluye micrófono cableado;Dimensiones: 28 x 28 x 82 cm
 D-S8040BT;;Parlantes;199900;;;FOTOS1;;Parlante Bluetooth;"Potencia: 5000W PMPO con dos parlantes de 8"" y un tweeter de 1""";Función karaoke: incluye micrófono cableado;Dimensiones: 25,5 x 26,5 x 54 cm
-D-S1200BT;;Parlantes;499900;SI;;FOTOS1;;Parlante Bluetooth;"Potencia: 12000W PMPO con  un woofer de 12"" y un tweeter";Función karaoke: incluye micrófono cableado;Dimensiones: 43 x 48 x 81,5 cm
-D-S1205BT;;Parlantes;689900;SI;;FOTOS1;;Parlante Bluetooth;"Potencia: 18000W PMPO con  dos woofers de 12"" y un tweeter";Función karaoke: incluye micrófono cableado;Dimensiones: 43 x 48 x 117 cm
-D-S1210BT;;Parlantes;629900;SI;;FOTOS1;;Parlante Bluetooth;"Potencia: 18000W PMPO con  dos woofers de 12"" y dos tweeters de 3""";Función karaoke: incluye micrófono cableado;Dimensiones: 39,5 x 38 x 113 cm
+D-S1200BT;;Parlantes;499900;;;FOTOS1;;Parlante Bluetooth;"Potencia: 12000W PMPO con  un woofer de 12"" y un tweeter";Función karaoke: incluye micrófono cableado;Dimensiones: 43 x 48 x 81,5 cm
+D-S1205BT;;Parlantes;689900;;;FOTOS1;;Parlante Bluetooth;"Potencia: 18000W PMPO con  dos woofers de 12"" y un tweeter";Función karaoke: incluye micrófono cableado;Dimensiones: 43 x 48 x 117 cm
+D-S1210BT;;Parlantes;629900;;;FOTOS1;;Parlante Bluetooth;"Potencia: 18000W PMPO con  dos woofers de 12"" y dos tweeters de 3""";Función karaoke: incluye micrófono cableado;Dimensiones: 39,5 x 38 x 113 cm
 D-C120USBP;;Radios;AGOTADO;;;FOTOS1;;Radio Reproductos AM/FM;Dimensiones: 22,3x12,6x20,1cm;Alimentacion: 220V;Reproduce: CD/CD-R/CD-RW/MP3
 D-C120USBR;;Radios;AGOTADO;;;FOTOS1;;Radio Reproductos AM/FM;Dimensiones: 22,3x12,6x20,1cm;Alimentacion: 220V;Reproduce: CD/CD-R/CD-RW/MP3
 D-RK1;;Radios;AGOTADO;;;FOTOS1;'7798019955284;Radio Portátil Análoga AM/FM;Dimensiones: 6x10x2cm;"Alimentación:  2 pilas ""AA""";Dimensiones: 6x10x2cm
@@ -302,7 +302,7 @@ D-CE30-BU;;Tiempo Libre;419900;SI;;FOTOS2;;Cama Elástica Saltarina Reforzada 3,
 ML-BEACH;;Tiempo Libre;AGOTADO;;;FOTOS2;;Silla Playera;Altura 80cm, Ancho 50cm;Soporta hasta 90Kg;Estructura de Acero con PVC pintado
 ML-BEACH2;;Tiempo Libre;AGOTADO;;;FOTOS2;;Silla Playera;Altura 80cm, Ancho 50cm;Soporta hasta 90Kg;Estructura de Acero con PVC pintado
 ML-CARRO02;;Tiempo Libre;129900;;;FOTOS2;;Carro Plegable Camping Playa | Color negro;Dimensiones: 90*53*98cm/ Plegado: 53*19*75cm.;Capacidad de Carga: 80kgs;Rueda de PVC + Estructura de acero
-ML-CARRO04;;Tiempo Libre;129900;SI;;FOTOS2;;Carro Plegable Camping Playa | Color beige;Dimensiones: 90*53*98cm/ Plegado: 53*19*75cm.;Capacidad de Carga: 80kgs;Rueda de PVC + Estructura de acero
+ML-CARRO04;;Tiempo Libre;129900;;;FOTOS2;;Carro Plegable Camping Playa | Color beige;Dimensiones: 90*53*98cm/ Plegado: 53*19*75cm.;Capacidad de Carga: 80kgs;Rueda de PVC + Estructura de acero
 ML-CONS02A;;Tiempo Libre;AGOTADO;;;FOTOS2;;Conservadora Plegable Portátil;Dimensiones: 39 x 23 x 39cm;Capacidad: 21L;NO ES impermeable. Usar Pack de gel
 ML-CONS02B;;Tiempo Libre;AGOTADO;;;FOTOS2;;Conservadora Plegable Portátil;Dimensiones: 39 x 23 x 39cm;Capacidad: 21L;NO ES impermeable. Usar Pack de gel
 ML-CONS02C;;Tiempo Libre;AGOTADO;;;FOTOS2;;Conservadora Plegable Portátil;Dimensiones: 39 x 23 x 39cm;Capacidad: 21L;NO ES impermeable. Usar Pack de gel
@@ -406,5 +406,5 @@ ML-MOCH42V;;Mochilas y Bolsos;68900;;;FOTOS2;;Mochila Camping 65L;Alto: 68cm, Pr
 ML-MOCH43G;;Mochilas y Bolsos;39900;;;FOTOS2;;Mochila de Viaje Impermeable 27L;"Porta notebooks de hasta 15.6""";Color: Gris;
 ML-MOCH43L;;Mochilas y Bolsos;39900;;;FOTOS2;;Mochila de Viaje Impermeable 27L;"Porta notebooks de hasta 15.6""";Color: Celeste;
 ML-MOCH43R;;Mochilas y Bolsos;39900;;;FOTOS2;;Mochila de Viaje Impermeable 27L;"Porta notebooks de hasta 15.6""";Color: Rosa;
-D-AC01;;Aires Acondicionados;539900;;;FOTOS1;;Aire Acondicionado Portatil Frio / Calor; 2600 Watts / Capacidad de 9000 BTU / Gas R290;Superficie recomendada 12–18 m² / Timer 24 Horas / Deshumidificacion 1.2L/h;Incluye control remoto
-D-AC02;;Aires Acondicionados;729900;;;FOTOS1;;Aire Acondicionado Portatil Frio / Calor; 3500 Watts / Capacidad de 12000 BTU / Gas R290;Superficie recomendada 22–25 m² / Timer 24 Horas / Deshumidificacion 1.3L/h;Incluye control remoto
+D-AC01;;Aires Acondicionados;539900;SI;;FOTOS1;;Aire Acondicionado Portatil Frio / Calor; 2600 Watts / Capacidad de 9000 BTU / Gas R290;Superficie recomendada 12–18 m² / Timer 24 Horas / Deshumidificacion 1.2L/h;Incluye control remoto
+D-AC02;;Aires Acondicionados;729900;SI;;FOTOS1;;Aire Acondicionado Portatil Frio / Calor; 3500 Watts / Capacidad de 12000 BTU / Gas R290;Superficie recomendada 22–25 m² / Timer 24 Horas / Deshumidificacion 1.3L/h;Incluye control remoto
